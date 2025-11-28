@@ -1,0 +1,7 @@
+{
+    "refresh_interval": 5,
+    "high_risk_countries": ["RU", "CN", "KP", "IR", "SY"],
+    "whitelist_processes": ["chrome.exe", "firefox.exe", "msedge.exe", "svchost.exe", "discord.exe", "steam.exe"],
+    "whitelist_domains": ["*.google.com", "*.googleapis.com", "*.microsoft.com", "*.windowsupdate.com"],
+    "max_history": 100
+}
